@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Natalia
 
-<!--
-**nataliagirei/nataliagirei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master's student in Artificial Intelligence & Machine Learning with experience in data analysis, fraud-risk analytics, and applied AI development.
 
-Here are some ideas to get you started:
+I build end-to-end projects involving machine learning, computer vision, retrieval-augmented systems, and data processing pipelines. My interests include developing practical AI solutions, understanding model limitations through experiments, and applying data-driven methods to solve real-world business problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+### FraudRisk-Matcher
+
+Detecting potential conflicts of interest and fraud risks by linking employees and company owners using fuzzy matching, phonetic algorithms, transliteration, and address normalization.
+
+### Lumina AI Assistant
+
+Video intelligence platform combining speech recognition, RAG, visual analysis, and agentic AI workflows to extract insights from video and audio content.
+
+### Figure Skating Jump Recognition
+
+Computer vision research project investigating the challenges of classifying figure skating jumps from small datasets using deep learning and temporal modeling.
+
+## Technologies
+
+Python • Pandas • NumPy • Scikit-Learn • PyTorch • Streamlit • FAISS • Whisper • Computer Vision • Machine Learning • Data Analysis
+
+## Currently
+
+* MSc in Artificial Intelligence & Machine Learning
+* Building ML and AI portfolio projects
+* Exploring computer vision, agentic AI and applied machine learning
